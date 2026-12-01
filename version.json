@@ -1,19 +1,5 @@
 {
   "version": "2.0",
   "download_url": "https://github.com/HengAudom/photo-print-studio/releases/download/photo-print-studio-v2.0/PhotoPrintStudio.exe",
-  "notes": "
-  ការរចនាថ្មី / New design
-    -រូបរាងថ្មី ស្អាត ប្រើពណ៌មេតែមួយ / Cleaner modern look with one main colour
-    -ប៊ូតុងប្ដូរភាសា ខ្មែរ ⇄ EN / Khmer ⇄ English language switch
-    -Dark mode ស្អាតជាងមុន / Improved dark mode
-    -អក្សរលែងត្រូវកាត់ បង្អួចសមនឹងអេក្រង់ និងនៅចំកណ្ដាល / No more cut-off text; window fits the screen and opens centred
-    -ផ្នែក 1–7 តាមលំដាប់ / Sections numbered 1–7 in order
-    -Margin/Gap ងាយកែជាងមុន / Simpler margin and gap inputs
-    -ប៊ូតុងទំហំរហ័សធំជាងមុន / Bigger quick-size buttons
-    -Dropdown និង Icon Undo/Redo ថ្មី / New dropdown and Undo/Redo icons
-  ការកែលម្អ / Improvements
-    -បន្ទាត់កាត់ស្ដើង 0.1 mm ដូចគ្នាលើអេក្រង់ និង PDF / Thin 0.1 mm cut lines, same on screen and in PDF
-    -ប្រអប់ទទេលែងមានបន្ទាត់កាត់ពេល Save PDF / Print / Empty cells no longer get cut lines in PDF / Print
-    -កែអក្សរកាត់ក្នុងផ្ទាំង Support / Fixed cut-off text in the Support window
-  "
+  "notes": "<b>ការរចនាថ្មី / New design</b><br>- រូបរាងថ្មី ស្អាត ប្រើពណ៌មេតែមួយ / Cleaner modern look with one main colour<br>- ប៊ូតុងប្ដូរភាសា ខ្មែរ ⇄ EN / Khmer ⇄ English language switch<br>- Dark mode ស្អាតជាងមុន / Improved dark mode<br>- អក្សរលែងត្រូវកាត់ បង្អួចសមនឹងអេក្រង់ និងនៅចំកណ្ដាល / No more cut-off text; window fits the screen and opens centred<br>- ផ្នែក 1–7 តាមលំដាប់ / Sections numbered 1–7 in order<br>- Margin/Gap ងាយកែជាងមុន / Simpler margin and gap inputs<br>- ប៊ូតុងទំហំរហ័សធំជាងមុន / Bigger quick-size buttons<br>- Dropdown និង Icon Undo/Redo ថ្មី / New dropdown and Undo/Redo icons<br><br><b>ការកែលម្អ / Improvements</b><br>- កាត 4×6 cm បង្ហាញឈ្មោះ 4×6 cm (ទំហំបោះពុម្ពនៅ 3.5×4.7 cm ដដែល) / 4×6 cm cards now show 4×6 cm (print size unchanged)<br>- បន្ទាត់កាត់ស្ដើង 0.1 mm ដូចគ្នាលើអេក្រង់ និង PDF / Thin 0.1 mm cut lines, same on screen and in PDF<br>- ប្រអប់ទទេលែងមានបន្ទាត់កាត់ពេល Save PDF / Print / Empty cells no longer get cut lines in PDF / Print<br>- កែអក្សរកាត់ក្នុងផ្ទាំង Support / Fixed cut-off text in the Support window"
 }
